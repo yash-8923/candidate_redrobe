@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+Idea Submission Template _ Redrob.pptx
+
+live_run.cast
+demo.tape
+res.txt
+.code-review-graph

@@ -1,0 +1,12 @@
+[project]
+name = "ranking-agent"
+version = "0.1.0"
+description = "Intelligent Candidate Ranking — Redrob Hackathon"
+requires-python = ">=3.11"
+dependencies = [
+    "polars",
+    "sentence-transformers",
+    "numpy",
+    "psutil",
+    "python-docx",
+]

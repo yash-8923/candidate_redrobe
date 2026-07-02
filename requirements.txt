@@ -1,0 +1,6 @@
+polars
+numpy
+sentence-transformers
+psutil
+python-docx
+gradio
